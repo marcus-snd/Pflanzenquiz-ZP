@@ -1,0 +1,13 @@
+Pflanzenquiz 4.1 – GitHub Pages
+
+1. ZIP entpacken. Kostenloses GitHub-Konto und öffentliches Repository erstellen.
+2. Alle Dateien aus diesem Ordner (nicht den Ordner selbst) in das Repository hochladen und committen.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save. Den angezeigten HTTPS-Link öffnen.
+4. iPhone: Link in Safari öffnen, Teilen > Zum Home-Bildschirm (als Web-App öffnen, falls angeboten).
+5. Gemeinsame Bilder hinzufügen: Pflanze auswählen, Gesamt- und Detailfoto hinterlegen. Änderungen sind zunächst lokal.
+6. Gemeinsamen Bildbestand exportieren. Die Datei shared-photos.json im Repository ersetzen und committen. Der Link bleibt gleich. Andere Nutzer erhalten beim nächsten Online-Aufruf den neuen Bestand. Keine privaten Bilder oder Lernstände werden exportiert.
+7. Eigene Bilder einfügen: nur lokal; sie überlagern gemeinsame Fotos. Persönliche Sicherung exportieren bewahrt lokale Fotos und Lernstand. Wiederherstellung per Import.
+
+Nur Fotos veröffentlichen, deren Lizenz dies erlaubt; erforderliche Quellen-/Lizenzangaben separat im Repository ergänzen. GitHub-Webuploads sind je Datei auf 25 MiB begrenzt; bei großem Bildbestand ist eine Aufteilung/Komprimierung oder anderer Uploadweg nötig. Originalbilder können viel Speicher belegen. Offline erst nach erfolgreichem vollständigem Online-Laden. Lokale Daten können gelöscht werden; Sicherung empfohlen. iOS nicht praktisch getestet. Frühere HTML-Dateien werden nicht automatisch migriert.
+
+Version 4.1: Lernbewertung speichert und wechselt direkt zur nächsten Pflanze (am Ende zurück zum Anfang). Zurück und Weiter bleiben verfügbar. Bei Updates shared-photos.json nicht durch die leere Startdatei ersetzen.
