@@ -1,13 +1,56 @@
-Pflanzenquiz 4.1 – GitHub Pages
+PFLANZENQUIZ 5.0 – GITHUB PAGES
+================================
+Basis: Version 4.3 mit unveränderter Reihenfolge und 134 Pflanzen.
+142 Standardfotos (Lehrgang 01) aus der bereitgestellten JSON-Datei.
+Originale Bildbytes unverändert; Lehrgang 07 hat noch 126 freie Bildplätze.
+Botanische Merkmale und Quellenstand 4.3 unverändert, nicht vollständig fachlich geprüft.
 
-1. ZIP entpacken. Kostenloses GitHub-Konto und öffentliches Repository erstellen.
-2. Alle Dateien aus diesem Ordner (nicht den Ordner selbst) in das Repository hochladen und committen.
-3. Settings > Pages > Deploy from a branch > main > / (root) > Save. Den angezeigten HTTPS-Link öffnen.
-4. iPhone: Link in Safari öffnen, Teilen > Zum Home-Bildschirm (als Web-App öffnen, falls angeboten).
-5. Gemeinsame Bilder hinzufügen: Pflanze auswählen, Gesamt- und Detailfoto hinterlegen. Änderungen sind zunächst lokal.
-6. Gemeinsamen Bildbestand exportieren. Die Datei shared-photos.json im Repository ersetzen und committen. Der Link bleibt gleich. Andere Nutzer erhalten beim nächsten Online-Aufruf den neuen Bestand. Keine privaten Bilder oder Lernstände werden exportiert.
-7. Eigene Bilder einfügen: nur lokal; sie überlagern gemeinsame Fotos. Persönliche Sicherung exportieren bewahrt lokale Fotos und Lernstand. Wiederherstellung per Import.
+INSTALLATION / UPDATE
+1. ZIP auf dem PC vollständig entpacken.
+2. Bestehendes GitHub-Repository öffnen (Branch main, Stammverzeichnis).
+3. Add file > Upload files: den Ordner bilder-01-gesamt aus dem Explorer
+   hineinziehen (71 Dateien). Commit changes. Dann analog bilder-01-detail
+   (71 Dateien). Ordnernamen beibehalten, nicht nur deren Inhalt hochladen.
+4. Erst danach die neun losen Dateien im Paket ins Stammverzeichnis hochladen:
+   app.js, index.html, style.css, sw.js, manifest.webmanifest, icon-192.png,
+   icon-512.png, shared-photos.json, ANLEITUNG.txt. Commit changes.
+5. Bestehende Dateien gleichen Namens werden aktualisiert. Nichts vorher löschen.
+   GitHub Pages bleibt auf main / (root); der Internetlink bleibt unverändert.
+6. Nach abgeschlossener Pages-Bereitstellung die Web-App schließen und neu öffnen.
+   Startseite muss Version 5.0 anzeigen.
 
-Nur Fotos veröffentlichen, deren Lizenz dies erlaubt; erforderliche Quellen-/Lizenzangaben separat im Repository ergänzen. GitHub-Webuploads sind je Datei auf 25 MiB begrenzt; bei großem Bildbestand ist eine Aufteilung/Komprimierung oder anderer Uploadweg nötig. Originalbilder können viel Speicher belegen. Offline erst nach erfolgreichem vollständigem Online-Laden. Lokale Daten können gelöscht werden; Sicherung empfohlen. iOS nicht praktisch getestet. Frühere HTML-Dateien werden nicht automatisch migriert.
+BILDER ERGÄNZEN UND VERÖFFENTLICHEN
+- Gemeinsam hinzufügen: Fotos werden erst lokal gespeichert.
+- Gemeinsamen Bildbestand ergänzen (JSON): akzeptiert alte v1-Exporte,
+  ergänzt den vorhandenen Bestand; gleiche Bild-IDs werden ersetzt.
+  Leere/null-Einträge löschen keine vorhandenen Bilder.
+- Gemeinsamen Bildbestand exportieren: eine JSON-Datei mit den tatsächlichen
+  Bilddaten aller wirksamen gemeinsamen Bilder (auch veröffentlichte Fotos).
+  Für Kollegen zum Importieren, nicht für den direkten GitHub-Webupload.
+- GitHub-Bildpaket exportieren (ZIP): auf einem PC im gehosteten Quiz ausführen.
+  Die ZIP enthält alle wirksamen gemeinsamen Bilder als Einzeldateien und
+  eine kleine shared-photos.json als Index. Sie enthält keine eigenen Bilder
+  oder Lernstände. Entpacken, jeden enthaltenen Bilderordner separat ins
+  Stammverzeichnis von GitHub ziehen; jeweils Commit changes. Erst wenn alle
+  Ordner hochgeladen sind, shared-photos.json im Stammverzeichnis ersetzen.
+  App-Dateien müssen dabei nicht erneut hochgeladen werden.
+- GitHub erlaubt per Browser maximal 100 Dateien gleichzeitig und 25 MiB
+  pro Datei. Die vier Bildordner (01/07, gesamt/detail) haben jeweils höchstens
+  71 Dateien. Alte, nicht mehr referenzierte Fotos können im Repo verbleiben.
+- Nur Bilder mit passenden Veröffentlichungsrechten hochladen. Die öffentliche
+  Website und ihr Repository sind grundsätzlich für jedermann zugänglich.
+- Eigene Fotos bleiben lokal und haben Vorrang bei der Anzeige. Auch lokale
+  gemeinsame Änderungen haben Vorrang vor später veröffentlichten Bildern.
+  Im Bildeditor lässt sich pro Bild die veröffentlichte Version wiederherstellen.
 
-Version 4.1: Lernbewertung speichert und wechselt direkt zur nächsten Pflanze (am Ende zurück zum Anfang). Zurück und Weiter bleiben verfügbar. Bei Updates shared-photos.json nicht durch die leere Startdatei ersetzen.
+LERNFORTSCHRITT
+- Die Bewertung einer Pflanze springt wie bisher zur nächsten Lernkarte.
+- Bei einer bereits bewerteten Karte: Als noch nicht gelernt markieren.
+- Startseite: Lernfortschritt zurücksetzen (mit Bestätigung). Fotos bleiben.
+- Lokaler Speicher bleibt wie in 4.3; persönliche Sicherung regelmäßig exportieren.
+- Standardbilder werden beim Anzeigen zwischengespeichert. Auf der Startseite
+  können alle aktuell veröffentlichten Standardbilder bewusst offline gespeichert
+  werden. Der erste Aufruf bzw. das Herunterladen benötigt Internet. Browser
+  können lokale Daten und Caches löschen; Offline-Funktion nicht garantiert.
+- Safari: Teilen > Zum Home-Bildschirm > Als Web-App öffnen. Separate lokale
+  Speicherstände je nach Browser/App sind möglich.

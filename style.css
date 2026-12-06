@@ -6,3 +6,5 @@
 #answers .row > button{min-height:56px;overflow-wrap:anywhere} #answers .revealed-name{font-weight:700;background:#e1efdc;color:#203020;cursor:default;border-color:#8eb589} @media(prefers-color-scheme:dark){#answers .revealed-name{background:#324e35;color:#e8f4e3}}
 
 #sourceList details{margin:8px 0;padding:8px;border:1px solid var(--line,#aaa);border-radius:8px}#sourceList summary{cursor:pointer;overflow-wrap:anywhere}#sourceList p{font-size:.9rem;overflow-wrap:anywhere}.sourceLink{display:block;margin:10px 0;color:var(--acc,#327040);overflow-wrap:anywhere}
+
+.subtle{font-size:13px;padding:8px 12px;margin:6px 0;background:transparent} .photo-source{overflow-wrap:anywhere}
